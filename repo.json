@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-music-collabo",
+  "kind": "music_collabo",
+  "mode": "parent-only",
+  "childManaged": false,
+  "keyType": "bundle-name",
+  "urlTemplate": "https://untitled-world.github.io/untitled-music-collabo/{path}",
+  "deliveryBaseUrl": "https://untitled-world.github.io/untitled-music-collabo/",
+  "status": "ready"
+}
