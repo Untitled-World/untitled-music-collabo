@@ -33,12 +33,13 @@
       "height": 64
     },
     {
-      "path": "rhythm_game/collabo_tt/se_live_connect; se_live_good; se_live_great; se_live_perfect; se_live_tap; se_live_tap_blank; se_live_trace.wav",
+      "path": "rhythm_game/collabo_tt/se_live_connect.wav",
       "bundleName": "music_collabo/rhythm_game/collabo_tt",
       "sha256": "998d370223f6fe8b32e0683cfd0083c653e93e800a7556d62eba51c98210dd05",
       "size": 231568,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "se_live_connect; se_live_good; se_live_great; se_live_perfect; se_live_tap; se_live_tap_blank; se_live_trace"
     },
     {
       "path": "rhythm_game/collabo_tt/se_live_combo_voice_100.wav",
@@ -345,20 +346,22 @@
       "height": null
     },
     {
-      "path": "rhythm_game/collabo_tt/se_live_long; se_live_long_critical.wav",
+      "path": "rhythm_game/collabo_tt/se_live_long.wav",
       "bundleName": "music_collabo/rhythm_game/collabo_tt",
       "sha256": "2d2c34ab5614e8492a2da97b82bae49bc29e43eb199f5254c83732fda17ea03c",
       "size": 512084,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "se_live_long; se_live_long_critical"
     },
     {
-      "path": "rhythm_game/collabo_tt/se_live_connect_critical; se_live_critical; se_live_flick; se_live_flick_critical; se_live_trace_critical.wav",
+      "path": "rhythm_game/collabo_tt/se_live_connect_critical.wav",
       "bundleName": "music_collabo/rhythm_game/collabo_tt",
       "sha256": "4982776d53ccefb8f3eea464f1cca2f2e6cc382d2e03e541d228f5a01e0782fb",
       "size": 71560,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "se_live_connect_critical; se_live_critical; se_live_flick; se_live_flick_critical; se_live_trace_critical"
     },
     {
       "path": "rhythm_game/collabo_tt/se_live_end_all_perfect.wav",
